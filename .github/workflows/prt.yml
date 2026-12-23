@@ -1,0 +1,8 @@
+name: prt
+on: [pull_request_target]
+permissions: {}
+jobs:
+  prt:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo prt-ran-here
